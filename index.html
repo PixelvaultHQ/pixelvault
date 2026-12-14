@@ -1,1 +1,162 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b14">
+  <title>PixelVault | Gaming & Esports</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #090b14;
+      color: #f5f5fa;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #25283a;
+    }
+    .logo { font-size: 25px; font-weight: 800; }
+    .logo span { color: #9470ff; }
+    nav a {
+      color: #aaaabd;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+    .hero {
+      padding: 95px 8%;
+      background: linear-gradient(110deg, #17132d, #090b14 75%);
+    }
+    .tag {
+      color: #a98cff;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      max-width: 750px;
+      margin: 20px 0;
+      line-height: 1.05;
+    }
+    h1 span { color: #9c7aff; }
+    .hero p { color: #aaaabd; line-height: 1.7; max-width: 520px; }
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 14px 23px;
+      background: #8058ed;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+    section { padding: 55px 8%; }
+    .section-title { font-size: 27px; margin-bottom: 25px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #151827;
+      border: 1px solid #292d42;
+      border-radius: 12px;
+      padding: 25px;
+      min-height: 160px;
+    }
+    .card h3 { margin-bottom: 12px; }
+    .card p { color: #aaaabd; line-height: 1.6; font-size: 14px; }
+    .label {
+      color: #a98cff;
+      font-size: 11px;
+      letter-spacing: 1px;
+      margin-bottom: 15px;
+    }
+    footer {
+      border-top: 1px solid #25283a;
+      padding: 25px 8%;
+      color: #77798e;
+      font-size: 13px;
+    }
+    @media(max-width: 600px) {
+      header { padding: 18px 5%; }
+      nav a { margin-left: 9px; font-size: 12px; }
+      .hero, section { padding-left: 6%; padding-right: 6%; }
+      .hero { padding-top: 75px; padding-bottom: 75px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">PIXEL<span>VAULT</span></div>
+    <nav>
+      <a href="#news">News</a>
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="tag">THE GAMING & ESPORTS HUB</div>
+      <h1>Where gaming meets <span>competition.</span></h1>
+      <p>Discover esports, explore games, follow competitions and improve your gameplay. Everything gaming, in one place.</p>
+      <a class="button" href="#news">Explore PixelVault →</a>
+    </div>
+
+    <section id="news">
+      <h2 class="section-title">Explore PixelVault</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="label">LATEST UPDATES</div>
+          <h3>Gaming News</h3>
+          <p>Stay informed about the latest gaming and esports developments.</p>
+        </article>
+        <article class="card">
+          <div class="label">COMPETITION</div>
+          <h3>Esports</h3>
+          <p>Follow competitive gaming, teams and tournaments.</p>
+        </article>
+        <article class="card">
+          <div class="label">DISCOVER</div>
+          <h3>Games</h3>
+          <p>Explore your favourite games and discover new ones.</p>
+        </article>
+        <article class="card">
+          <div class="label">LEVEL UP</div>
+          <h3>Guides</h3>
+          <p>Find tips, strategies and resources to improve your gameplay.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="games">
+      <h2 class="section-title">Gaming starts here.</h2>
+      <div class="cards">
+        <article class="card"><h3>Counter-Strike 2</h3><p>Competitive FPS and esports.</p></article>
+        <article class="card"><h3>Fortnite</h3><p>Battle royale and competitive events.</p></article>
+        <article class="card"><h3>Valorant</h3><p>Tactical FPS and professional teams.</p></article>
+        <article class="card"><h3>More games</h3><p>Gaming has no limits.</p></article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About PixelVault</h2>
+      <p style="color:#aaaabd;line-height:1.8;max-width:600px">
+        PixelVault is a gaming platform built for everyone.
+        From casual players to competitive esports fans,
+        our goal is to bring the gaming community together.
+      </p>
+    </section>
+  </main>
+
+  <footer>© 2026 PixelVault. Built for gamers.</footer>
+</body>
+</html>
+
