@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fortnite | PixelVault</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #090912;
+      color: #f5f3ff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid #29283a;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      text-decoration: none;
+      color: white;
+    }
+
+    .logo span { color: #9960ff; }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .nav-links a:hover { color: #a875ff; }
+
+    .hero { padding: 65px 0 35px; }
+
+    .hero img {
+      width: 100%;
+      max-height: 380px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-top: 25px;
+    }
+
+    .eyebrow {
+      color: #ae82ff;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 { font-size: 42px; margin: 14px 0; }
+
+    p {
+      color: #bcb9d0;
+      line-height: 1.7;
+    }
+
+    .news-section { padding: 30px 0 80px; }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #131321;
+      border: 1px solid #302d45;
+      border-radius: 14px;
+      padding: 25px;
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #9960ff;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #261b3e;
+      color: #c5a5ff;
+      padding: 7px 12px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+
+    .article-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: #a875ff;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    footer {
+      border-top: 1px solid #29283a;
+      padding: 28px 0;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="cs2.html">CS2</a>
+        <a href="index.html#about">About</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">COMPETITIVE GAMING</div>
+    <h1>Fortnite</h1>
+    <p>News, tournaments and stories from the world of competitive Fortnite.</p>
+    <img src="images/fortnite-esports.png" alt="Illustrative Fortnite esports artwork">
+  </section>
+
+  <section class="news-section">
+    <div class="eyebrow">LATEST COVERAGE</div>
+    <h2>Fortnite News</h2>
+
+    <div class="news-grid">
+      <article class="card">
+        <span class="tag">CHAMPIONSHIP NEWS</span>
+        <img src="images/fortnite-esports.png" alt="Illustrative Fortnite esports artwork">
+        <h3>SwizzY and Pixie crowned Global Championship champions</h3>
+        <p>Catch up on the latest Fortnite competitive coverage.</p>
+        <a class="article-link" href="fortnite-news.html">READ FULL STORY →</a>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+    <p>Your destination for competitive gaming and esports.</p>
+    <p>© 2026 PixelVault. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
