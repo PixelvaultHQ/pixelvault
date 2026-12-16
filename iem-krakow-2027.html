@@ -1,1 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IEM Kraków 2027 | PixelVault</title>
 
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #090912;
+      color: #f5f3ff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: min(1000px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid #29283a;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      color: white;
+      text-decoration: none;
+    }
+
+    .logo span { color: #9960ff; }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .nav-links a:hover { color: #a875ff; }
+
+    .hero { padding: 85px 0 45px; }
+
+    .eyebrow {
+      color: #ae82ff;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 { font-size: 46px; }
+    h2 { font-size: 25px; }
+
+    p {
+      color: #bcb9d0;
+      line-height: 1.8;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #282044;
+      color: #c5a5ff;
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+      margin: 30px 0 50px;
+    }
+
+    .info-card, .content-card {
+      background: #131321;
+      border: 1px solid #302d45;
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .info-card h3 {
+      color: #a875ff;
+      font-size: 13px;
+    }
+
+    .info-card p {
+      color: white;
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    .content-card { margin-bottom: 22px; }
+
+    .status {
+      color: #a875ff;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: #b995ff;
+      margin: 25px 0;
+    }
+
+    footer {
+      border-top: 1px solid #29283a;
+      padding: 28px 0;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 35px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="cs2.html">CS2</a>
+        <a href="fortnite.html">Fortnite</a>
+        <a href="tournaments.html">Calendar</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">COUNTER-STRIKE 2 · TOURNAMENT</div>
+    <h1>IEM Kraków 2027</h1>
+    <p>
+      One of the major stops on the international
+      Counter-Strike competitive calendar.
+    </p>
+    <span class="tag">UPCOMING EVENT</span>
+  </section>
+
+  <section class="info-grid">
+
+    <div class="info-card">
+      <h3>DATES</h3>
+      <p>January 27 – February 7, 2027</p>
+    </div>
+
+    <div class="info-card">
+      <h3>LOCATION</h3>
+      <p>Kraków, Poland</p>
+    </div>
+
+    <div class="info-card">
+      <h3>PRIZE POOL</h3>
+      <p>$1,220,000</p>
+    </div>
+
+    <div class="info-card">
+      <h3>GAME</h3>
+      <p>Counter-Strike 2</p>
+    </div>
+
+  </section>
+
+  <section class="content-card">
+    <h2>About the tournament</h2>
+    <p>
+      IEM Kraków brings together top Counter-Strike teams
+      to compete on an international stage. Follow the
+      tournament as teams battle for the championship.
+    </p>
+  </section>
+
+  <section class="content-card">
+    <h2>Schedule</h2>
+    <p>Stage 1: January 27–29</p>
+    <p>Main event: January 30 – February 7</p>
+    <div class="status">DETAILED MATCH SCHEDULE TO BE CONFIRMED</div>
+  </section>
+
+  <section class="content-card">
+    <h2>Teams and results</h2>
+    <p>
+      Team information, match results and standings
+      will be updated when officially confirmed.
+    </p>
+    <div class="status">AWAITING UPDATES</div>
+  </section>
+
+  <a class="back-link" href="tournaments.html">
+    ← Back to tournament calendar
+  </a>
+
+</main>
+
+<footer>
+  <div class="container">
+    <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+    <p>Your destination for competitive gaming and esports.</p>
+    <p>© 2026 PixelVault. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
