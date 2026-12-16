@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | PixelVault</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #090912;
+      color: #f5f3ff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: min(1000px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid #29283a;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      color: white;
+      text-decoration: none;
+    }
+
+    .logo span { color: #9960ff; }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .nav-links a:hover { color: #a875ff; }
+
+    .hero { padding: 90px 0 55px; }
+
+    .eyebrow {
+      color: #ae82ff;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin: 18px 0;
+    }
+
+    h2 { font-size: 27px; }
+
+    p {
+      color: #bcb9d0;
+      line-height: 1.8;
+      max-width: 750px;
+    }
+
+    .content-section {
+      padding: 35px 0;
+      border-top: 1px solid #29283a;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .info-card {
+      background: #131321;
+      border: 1px solid #302d45;
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .info-card h3 { color: #c5a5ff; }
+
+    footer {
+      border-top: 1px solid #29283a;
+      padding: 28px 0;
+      margin-top: 60px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 36px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="cs2.html">CS2</a>
+        <a href="fortnite.html">Fortnite</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">ABOUT PIXELVAULT</div>
+    <h1>Where gaming meets competition.</h1>
+    <p>
+      PixelVault is an independent gaming and esports project
+      focused on competitive gaming, tournament coverage and
+      the stories behind the players and teams.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>Our mission</h2>
+    <p>
+      Our goal is to make competitive gaming news easier to
+      discover and follow. We want to highlight important
+      moments, exciting tournaments and developments across
+      the esports scene.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>What we cover</h2>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <h3>Counter-Strike 2</h3>
+        <p>Professional teams, tournaments, results and competitive updates.</p>
+        <a href="cs2.html">Explore CS2 →</a>
+      </article>
+
+      <article class="info-card">
+        <h3>Fortnite</h3>
+        <p>Competitive events, players, championships and tournament stories.</p>
+        <a href="fortnite.html">Explore Fortnite →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>Our approach</h2>
+    <p>
+      We aim to publish clear, informative and responsible
+      gaming coverage. Accuracy, transparency and respect
+      for original sources matter to us.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+    <p>Your destination for competitive gaming and esports.</p>
+    <p>© 2026 PixelVault. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
