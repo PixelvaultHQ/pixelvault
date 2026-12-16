@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournament Calendar | PixelVault</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #090912;
+      color: #f5f3ff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid #29283a;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      color: white;
+      text-decoration: none;
+    }
+
+    .logo span { color: #9960ff; }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .nav-links a:hover { color: #a875ff; }
+
+    .hero {
+      padding: 75px 0 40px;
+    }
+
+    .eyebrow {
+      color: #ae82ff;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 { font-size: 44px; }
+
+    p {
+      color: #bcb9d0;
+      line-height: 1.7;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+      padding: 20px 0 70px;
+    }
+
+    .event-card {
+      background: #131321;
+      border: 1px solid #302d45;
+      border-radius: 12px;
+      padding: 25px;
+      transition: 0.2s;
+    }
+
+    .event-card:hover {
+      transform: translateY(-5px);
+      border-color: #9960ff;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #282044;
+      color: #c5a5ff;
+      padding: 7px 11px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .status {
+      color: #a875ff;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    footer {
+      border-top: 1px solid #29283a;
+      padding: 28px 0;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="cs2.html">CS2</a>
+        <a href="fortnite.html">Fortnite</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">THE COMPETITIVE SCENE</div>
+    <h1>Tournament Calendar</h1>
+    <p>
+      Follow competitive CS2 and Fortnite.
+      Discover upcoming tournaments, event schedules
+      and results, all in one place.
+    </p>
+  </section>
+
+  <section class="calendar-grid">
+
+    <article class="event-card">
+      <span class="tag">COUNTER-STRIKE 2</span>
+      <h2>Upcoming CS2 events</h2>
+      <p>Major tournaments, professional leagues and international competitions.</p>
+      <div class="status">EVENTS TO BE ANNOUNCED</div>
+    </article>
+
+    <article class="event-card">
+      <span class="tag">FORTNITE</span>
+      <h2>Upcoming Fortnite events</h2>
+      <p>FNCS, competitive cups and major Fortnite championships.</p>
+      <div class="status">EVENTS TO BE ANNOUNCED</div>
+    </article>
+
+    <article class="event-card">
+      <span class="tag">RESULTS</span>
+      <h2>Recent tournament results</h2>
+      <p>Match results, championship winners and important competitive moments.</p>
+      <div class="status">UPDATES COMING SOON</div>
+    </article>
+
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <a class="logo" href="index.html">PIXEL<span>VAULT</span></a>
+    <p>Your destination for competitive gaming and esports.</p>
+    <p>© 2026 PixelVault. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
